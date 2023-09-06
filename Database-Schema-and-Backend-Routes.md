@@ -1,6 +1,6 @@
 # Database Schema and Backend Routes
 ## Database Schema
-![Screenshot 2023-09-06 101316](https://github.com/amorrow616/a-A-Capstone/assets/122557474/9ae74dcc-3c70-4c8b-8553-96f057f4e16c)
+![Screenshot 2023-09-06 153207](https://github.com/amorrow616/a-A-Capstone/assets/122557474/04e184be-113b-46fa-9876-a8ce0fe89489)
 ## Backend Routes
 ### Users
 `GET /api/users/:id`
